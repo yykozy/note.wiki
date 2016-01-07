@@ -6,3 +6,13 @@
    --with-xml2-include=$XML2_INCLUDE
 % sudo gem install rails --no-ri --no-rdoc -V
 ```
+
+## RSense
+```
+% brew install rsense
+:set ft:ruby
+
+```
+
+## ruby indent
+http://easyramble.com/set-vim-indent-with-filetype.html
