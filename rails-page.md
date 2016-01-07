@@ -1,3 +1,4 @@
+```
 % rails new sample01
 % cd sample01
 % rails g controller users index show new
@@ -8,6 +9,8 @@
 % ls -l db/migrate/20160107130733_create_users.rb
 % rake db:migrate
 % vim db/seeds.rb
+```
+db/seeds.rb
 ```
 @user = User.new
 @user.name = 'Ryo Suzuki'
@@ -23,5 +26,7 @@
 @user.about = 'Nice to meet you. I am from database!'
 @user.save
 ```
+```
 % rake db:seeds
 % vim app/controllers/users_controller.rb
+```
